@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 ## Where it is developed
 
 The package is developed in [UAMS-Web/patches-pest-plugin-browser](https://github.com/UAMS-Web/patches-pest-plugin-browser) and read by consumers through a `vcs` repository entry, not from Packagist. Changes land through pull requests to `main`; [CONTRIBUTING.md](https://github.com/UAMS-Web/patches-pest-plugin-browser/blob/main/CONTRIBUTING.md) describes the path from issue to merge.

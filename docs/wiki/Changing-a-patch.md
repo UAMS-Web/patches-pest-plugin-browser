@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 A patch needs to change, a new one needs adding, or the set needs reordering. Every patch here is hand-written: edit the `.patch` file directly. There is no generator.
 
 1. **Branch from `main`** and edit the file under `patches/`. Keep the comment the patch adds to the upstream source (each one opens with `Temporary:` and names its ticket), so a reader of the patched file can find out why it is there.

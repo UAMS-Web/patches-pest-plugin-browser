@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 The package pins `pestphp/pest-plugin-browser` to exactly `5.2.0`, and every patch is written against that release. The patches are applied in this order, which is the order of `extra.patches` in `composer.json`. A later patch is cut against the output of the earlier ones, so none is reordered without re-cutting those after it.
 
 | Order | File | Changes | Tracking ticket |

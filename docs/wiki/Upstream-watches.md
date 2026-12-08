@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 The `Watch upstream fixes` workflow (`.github/workflows/watch-upstream.yml`) checks, once a day, the upstream issues and pull requests this package is waiting on. It comments on the tracking ticket in this repository only when something moves: an issue closes, a pull request merges or closes, or a release ships the merge. A weekly heartbeat comment on each open ticket shows the watch is still running. Closing a tracking ticket turns its watch off.
 
 ## Rows

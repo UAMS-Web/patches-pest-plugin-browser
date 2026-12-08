@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 The package carries its own semantic version, and each release pins exactly one `pestphp/pest-plugin-browser` version.
 
 | Change | Release |

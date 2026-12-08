@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 At the end of this walkthrough you will have applied every patch in the package, in order, to the upstream release it pins, and shown that the set is neither missing a hunk nor already applied. Run it after any change to a patch, before releasing.
 
 1. **Clone the pinned upstream release.** The package pins `pestphp/pest-plugin-browser` to exactly `5.2.0` in `composer.json`, so clone that tag:
