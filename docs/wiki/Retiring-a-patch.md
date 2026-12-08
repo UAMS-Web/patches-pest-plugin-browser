@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 An upstream release now carries the fix a patch exists for. The patch retires from this package once, rather than from each consumer.
 
 1. **Confirm the fix shipped in a tag.** Check the tags, not the GitHub Releases feed, and check that the tag contains the fix rather than only that it is newer:

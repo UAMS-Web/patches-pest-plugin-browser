@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 One entry per symptom, as you meet it in a consumer: the message or behavior, its cause, and the fix.
 
 - [The `browser` job hangs on Linux until it times out](#the-browser-job-hangs-on-linux-until-it-times-out)

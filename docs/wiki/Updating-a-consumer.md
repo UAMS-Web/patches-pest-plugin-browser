@@ -1,5 +1,3 @@
-Written against v1.0.1.
-
 A consumer already requires this package and a new release is out. Move it so the patches and the upstream package move together.
 
 1. **Update this package with its dependencies:**
