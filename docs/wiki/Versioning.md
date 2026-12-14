@@ -6,7 +6,7 @@ The package carries its own semantic version, and each release pins exactly one 
 | A patch is added or retired, or the pin moves within the upstream major | minor (`1.1.0`) |
 | The pin moves to a new upstream major | major (`2.0.0`) |
 
-A consumer requires the package with a caret range (`^1.0`), so it takes patch and minor releases and stays on the current upstream major. Update with `--with-dependencies` so the upstream package moves with the pin; [Updating a consumer](Updating-a-consumer.md) says why.
+A consumer requires the package with a caret range (`^1.0`), so it takes patch and minor releases and stays on the current upstream major. Updating the package needs `--with-dependencies`, or Composer holds the upstream package where it is and stays on an older release of this one. From v1.1.0 a consumer removes the package instead, as [Updating a consumer](Updating-a-consumer.md) describes.
 
 ## Example
 

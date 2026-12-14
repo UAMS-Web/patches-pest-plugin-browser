@@ -15,12 +15,9 @@ Each watch is one JSON file in `.github/upstream-watches/`, named `<tracker>-<ow
 
 ## Current rows
 
-| File | Watches | Tracking ticket | Patch |
-| --- | --- | --- | --- |
-| `2-pestphp-pest-plugin-browser-276.json` | [pestphp/pest-plugin-browser#276](https://github.com/pestphp/pest-plugin-browser/pull/276), `released: true` | [#2](https://github.com/UAMS-Web/patches-pest-plugin-browser/issues/2) | Per-attempt timeout |
-| `3-pestphp-pest-1754.json` | [pestphp/pest#1754](https://github.com/pestphp/pest/issues/1754) | [#3](https://github.com/UAMS-Web/patches-pest-plugin-browser/issues/3) | Playwright server without a shell |
+None. Every patch is retired, so the workflow has nothing to watch.
 
-No row carries `composer`. The workflow reads the installed version from `composer.lock`, and this package commits none: it is a library that pins `pestphp/pest-plugin-browser` in `composer.json`.
+A row added here carries no `composer` key: the workflow reads the installed version from `composer.lock`, and this package commits none.
 
 ## Adding and retiring a row
 
