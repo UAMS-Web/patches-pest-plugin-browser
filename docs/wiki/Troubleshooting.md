@@ -16,7 +16,7 @@ One entry per symptom, as you meet it in a consumer: the message or behavior, it
 
 Applying patches fails on a path under `vendor/uams-web/patches-pest-plugin-browser/patches/`.
 
-**Cause:** v1.1.0 removed every patch file, and the consumer's root `patches.json` still lists one.
+**Cause:** v1.1.0 removed every patch file, and the consumer still lists one, under `extra.patches` in its root `composer.json` or in a root `patches.json`.
 
 **Fix:** delete those entries and the package, as [Updating a consumer](Updating-a-consumer.md) describes.
 

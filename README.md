@@ -7,10 +7,10 @@ Patches that UAMS-Web repositories applied to [`pestphp/pest-plugin-browser`](ht
 ## Remove it from a consumer
 
 1. Remove `uams-web/patches-pest-plugin-browser` and its `vcs` entry under `repositories`.
-2. Remove every `patches.json` entry whose path starts `vendor/uams-web/patches-pest-plugin-browser/patches/`, then refresh the lock with `composer patches-relock`.
+2. Remove every patch entry whose path starts `vendor/uams-web/patches-pest-plugin-browser/patches/`, from `extra.patches` in the root `composer.json` and from any `patches.json`, then refresh the lock with `composer patches-relock`.
 3. Require `pestphp/pest-plugin-browser:^5.3` directly where the consumer still uses it.
 
-A consumer that stays on the package with `^1.0` moves to v1.1.0 on its next `composer update` of it with `--with-dependencies`. A `patches.json` entry left behind then names a file that no longer exists.
+A consumer that stays on the package with `^1.0` moves to v1.1.0 on its next `composer update` of it with `--with-dependencies`. A patch entry left behind then names a file that no longer exists.
 
 ## Documentation
 

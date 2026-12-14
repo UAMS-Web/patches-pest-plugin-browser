@@ -15,7 +15,7 @@ An upstream release now carries the fix a patch exists for. The patch retires fr
 
 4. **Update the [Patches](Patches.md) page** and release. Moving the pin within the upstream major and retiring a patch are both a minor release (see [Versioning](Versioning.md)).
 
-5. **Consumers adopt the release** as [Updating a consumer](Updating-a-consumer.md) describes. A consumer that listed the retired patch in its own `patches.json` removes that entry.
+5. **Consumers adopt the release** as [Updating a consumer](Updating-a-consumer.md) describes. A consumer that listed the retired patch itself, in its root `composer.json` or a root `patches.json`, removes that entry.
 
 When the last patch retires, the repository is archived, and each consumer removes the package.
 

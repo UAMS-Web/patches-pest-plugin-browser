@@ -2,7 +2,7 @@
 
 **Getting started**
 
-- [Installation (README)](https://github.com/UAMS-Web/patches-pest-plugin-browser#install)
+- [Removing the package (README)](https://github.com/UAMS-Web/patches-pest-plugin-browser#remove-it-from-a-consumer)
 - [Verifying the patch set](Verifying-the-patch-set.md)
 
 **Guides**
